@@ -4,7 +4,7 @@
       <input type="hidden" name="{{ field[0] }}" value='{{ field[1] }}' />
     {% endfor %}
     <div class="text-center">
-      <img src="/assets/v2/images/brands/mobilepay-subscriptions.svg" alt="MobilePay Subscriptions logo">
+      <img src="{{ model.image_path }}" alt="MobilePay Subscriptions logo">
     </div>
     <div>
       <p>{% t When you click the button below, the MobilePay Subscriptions window will open. %}</p>
